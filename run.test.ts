@@ -1,6 +1,6 @@
-import { add } from ".";
+import { add,subtract } from ".";
 
-import {expect,test} from 'bun:test'
+import {expect,expectTypeOf,test} from 'bun:test'
 
 test('add two number together',()=>{
     expect(add(3,4)).toBe(7)
@@ -8,3 +8,8 @@ test('add two number together',()=>{
 
 
 })
+
+test('subtract two numbers', () => { 
+    expect(subtract(10,3)).toBe(7)
+    expect(subtract(0,0)).toBe(0)
+ })
