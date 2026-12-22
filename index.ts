@@ -7,6 +7,8 @@ export function subtract(a:number,b:number) {
     
 }
 
+console.log("Hello");
+
 
 // export function multiply(a:number,b:number) {
 //     return a*b;
