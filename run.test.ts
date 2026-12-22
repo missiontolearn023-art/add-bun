@@ -1,4 +1,4 @@
-import { add,subtract } from ".";
+import { add,multiply,subtract } from ".";
 
 import {expect,expectTypeOf,test} from 'bun:test'
 
@@ -12,4 +12,10 @@ test('add two number together',()=>{
 test('subtract two numbers', () => { 
     expect(subtract(10,3)).toBe(7)
     expect(subtract(0,0)).toBe(0)
+ })
+
+ 
+test('Multiply two numbers', () => { 
+    expect(multiply(10,3)).toBe(30)
+    expect(multiply(0,0)).toBe(0)
  })
